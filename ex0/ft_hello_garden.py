@@ -6,9 +6,9 @@
 #    By: thais <thais@student.42.fr>                +#+  +:+       +#+         #
 #                                                 +#+#+#+#+#+   +#+            #
 #    Created: 2026/11/28 22:01:35 by thais             #+#    #+#              #
-#    Updated: 2026/11/28 22:44:19 by thais            ###   ########.fr        #
+#    Updated: 2026/11/29 16:33:33 by thais            ###   ########.fr        #
 #                                                                              #
 # **************************************************************************** #
 
-def	ft_hello_garden():
-	print("Welcome to the garden community!")
+def ft_hello_garden():
+    print("Welcome to the garden community!")
