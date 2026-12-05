@@ -8,7 +8,9 @@ def ft_seed_inventory(seed_type: str, quantity: int, unit: str) -> None:
         print(f"{name} seeds: {quantity} grams total")
     elif unit == "area":
         print(f"{name} seeds: covers {quantity} square meters")
+    else:
+        print("Unknown unit type")
 
-#ft_seed_inventory("tomato", 5, "grams")
+ft_seed_inventory("tomato", 5, "grams")
 #en gros, f avant le "" du print permet d'insérer des variables
 #directement à l'intérieur du texte. git 
